@@ -1,0 +1,11 @@
+Sustituye la foto de un personaje dejando el mismo nombre. Vale webp o jpg.
+
+jack        Jack Conway
+alanna      Alanna Monier
+horacio     Horacio Perez
+victor      Victor Volkov (también sirve viktor.webp)
+pogo        Pogo
+toni        Toni Gambino
+gustabo     Gustabo Garcia
+
+Si hay webp y jpg, se usa el webp. Si no hay ninguno, la ficha vuelve al retrato dibujado.
